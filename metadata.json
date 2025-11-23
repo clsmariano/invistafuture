@@ -1,0 +1,5 @@
+{
+  "name": "InvistaPro seus melhores investimentos",
+  "description": "Plataforma profissional de controle de investimentos compatível com ativos da B3 e internacionais. Inclui dashboards interativos, gráficos em tempo real (simulado), e consultoria de carteira via IA Gemini.",
+  "requestFramePermissions": []
+}
